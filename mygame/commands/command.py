@@ -208,7 +208,7 @@ class CmdNoMatch(BaseCommand):
             return
 
         room_name = room.key
-        room_desc = room.db.desc or room.desc or "A featureless room."
+        room_desc = room.db.desc or "A featureless room."
         
         # Exits, items, and characters in the current room
         room_exits = ", ".join([x.key for x in room.exits]) or "None"
