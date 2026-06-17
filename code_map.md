@@ -69,7 +69,7 @@ sequenceDiagram
     participant DB as SQLite DB (evennia.db3)
 
     Player->>MUD: Types: "open the rusty vent"
-    Note over MUD: Command parser finds no match.<br/>Falls back to CMD_NOMATCH.
+    Note over MUD: Command parser finds no match.<br/>Falls back to __nomatch_command.
     MUD->>Cmd: Invokes CmdNoMatch.func()
     Cmd->>DB: Gathers room description, items, exits, player inventory
     Cmd->>Cmd: Compiles prompt using settings.WORLD_THEME/LAWS/TONE

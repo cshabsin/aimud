@@ -193,7 +193,7 @@ class CmdNoMatch(BaseCommand):
     and forwards them to the AI Dungeon Master (Ollama) to narrate
     the result and dynamically mutate the world state.
     """
-    key = "CMD_NOMATCH"
+    key = "__nomatch_command"
     locks = "cmd:all()"
     auto_help = False
 
